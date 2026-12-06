@@ -268,6 +268,12 @@ provenance, dependencies, limitations, and licensing.
 
 ---
 
+## Sponsor
+
+Sponsoring REA FAANG helps verify references and keep the engineering catalog current. You can support the work through [GitHub Sponsors](https://github.com/sponsors/EnzoVezzaro).
+
+**Company sponsorships:** The [monthly README sponsorship tier](https://github.com/sponsors/EnzoVezzaro) includes space for your company’s name or logo here.
+
 ## License
 
 REA FAANG ships under the **MIT License** (see [`LICENSE`](LICENSE)). The repository also carries
