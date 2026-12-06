@@ -22,6 +22,11 @@ jobs:
       - name: Configure Pages
         uses: actions/configure-pages@v5
 
+      - name: Prepare optional web analytics in the Pages artifact
+        env:
+          AGENTIX_POSTHOG_PROJECT_TOKEN: ${{ vars.AGENTIX_POSTHOG_PROJECT_TOKEN }}
+        run: node .github/agentix-analytics/build.mjs site
+
       - name: Upload landing page artifact
         uses: actions/upload-pages-artifact@v3
         with:
